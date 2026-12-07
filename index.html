@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- bootstrap -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+    <link rel="stylesheet" href="./style.css">
+
+    <!-- icons -->
+     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
+
+     <!-- Includes the Mapbox GL JS CSS stylesheet -->
+    <link href="https://api.mapbox.com/mapbox-gl-js/v3.36.0/mapbox-gl.css" rel="stylesheet">
+
+    <title>Frontend Bootcamp</title>
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg bg-dark navbar-dark py-3 fixed-sm-top fixed-top">
+        <div class="container">
+            <a href="#" class="navbar-brand">Frontend Bootcamp </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navmenu">
+                <span class="navbar-toggler-icon">
+                </span>
+            </button>
+
+             <div class="collapse navbar-collapse" id="navmenu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a href="#learn" class="nav-link">What you will learn !!</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#questions" class="nav-link">Questions !!</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#instructors" class="nav-link">Instructors !!</a>
+                    </li>
+                </ul>
+             </div>
+        </div>
+    </nav>
+
+    <!-- Showcase -->
+    <section class="bg-dark text-light p-5 p-lg-0 pt-lg-5 text-center text-sm-start">
+        <div class="container">
+            <div class="d-sm-flex align-items-center justify-content-between">
+                <div>
+                    <h1>Become a <span class="text-warning">Web Developer</span></h1>
+                    <p class="lead my-4">
+                        We focus on teaching our student the fundamentals of the latest and greatest technologies to prepare them for their first dev role.
+                    </p>
+                    <button class="btn btn-primary btn-lg" data-bs-toggle="modal" data-bs-target="#enroll">Start the Enrollment !!</button>
+
+                    
+                </div>
+                <img src="./img/showcase.svg" alt="" class="img-fluid w-50 d-none d-sm-block">
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="bg-primary text-light p-5">
+        <div class="container">
+            <div class="d-md-flex align-items-center justify-content-between">
+                <h3 class="mb-3 mb-md-0">Sign Up for Our Newsletter !!</h3>
+
+                <div class="input-group mb-3 news-input">
+                    <input type="text" class="form-control" placeholder="Enter Email ">
+
+                    <button class="btn btn-dark btn-lg btn-outline theme-secondary input-group-btn" type="button">Button</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Boxes -->
+     <div class="section p-5">
+        <div class="container">
+            <div class="row text-center g-4">
+                <div class="col-md">
+                    <div class="col-md">
+                        <div class="card bg-dark text-light">
+                            <div class="card-body text-center">
+                                <div class="hi mb-3">
+                                    <i class="bi bi-laptop"></i>
+                                </div>
+
+                                <h3 class="card-title mb-3">Virtual</h3>
+
+                                <p class="card-text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Ad, inventore.</p>
+
+                                <a href="#" class="btn btn-primary">Read More</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md">
+                    <div class="col-md">
+                        <div class="card bg-secondary text-light">
+                            <div class="card-body text-center">
+                                <div class="hi mb-3">
+                                    <i class="bi bi-person-square"></i>
+                                </div>
+
+                                <h3 class="card-title mb-3">Hybrid</h3>
+
+                                <p class="card-text">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Ratione, quia!
+                                </p>
+
+                                <a href="#" class="btn btn-dark">Read More </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md">
+                    <div class="col-md">
+                        <div class="card bg-dark text-light">
+                            <div class="card-body text-center">
+                                <div class="hi mb-3">
+                                    <i class="bi bi-people"></i>
+                                </div>
+
+                                <h3 class="card-title mb-3">In Person</h3>
+
+                                <p class="card-text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Rerum, ullam?</p>
+
+                                <a href="#" class="btn btn-primary">Read More </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+     </div>
+
+     <!-- Learn  -->
+      <section class="p-5" id="learn">
+        <div class="container">
+            <div class="row align-items-center justify-content-between">
+                <div class="col-md">
+                    <img class="img-fluid d-none d-sm-block" src="./img/fundamentals.svg" alt="">
+                </div>
+                <div class="col-md p-5 text-center text-sm-start">
+                    <h2>Learn The Fundamentals</h2>
+                    <p class="lead">
+                        Lorem ipsum, dolor sit amet consectetur adipisicing elit. Officiis, quod quae repellendus nostrum repudiandae nemo?
+                    </p>
+                    <p>
+                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Ullam recusandae atque molestias aut. Unde velit hic corporis natus incidunt. Tempora dolores quis animi fugit facere velit quibusdam veniam dicta veritatis?
+                    </p>
+                    <a href="#" class="btn btn-light mt-3">
+                        <i class="bi bi-chevron-right"></i>Read More
+                    </a>
+                </div>
+            </div>
+        </div>
+      </section>
+
+      <!-- Learn -->
+      <section class="p-5 bg-dark text-light" id="learn">
+        <div class="container">
+            <div class="row align-items-center justify-content-between">
+                <div class="col-md p-5 text-center text-sm-start ">
+                    <h2>Learn React</h2>
+                    <p class="lead">
+                        Lorem ipsum, dolor sit amet consectetur adipisicing elit. Officiis, quod quae repellendus nostrum repudiandae nemo?
+                    </p>
+                    <p>
+                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Ullam recusandae atque molestias aut. Unde velit hic corporis natus incidunt. Tempora dolores quis animi fugit facere velit quibusdam veniam dicta veritatis?
+                    </p>
+                    <a href="#" class="btn btn-light mt-3">
+                        <i class="bi bi-chevron-right"></i>Read More
+                    </a>
+                </div>
+                <div class="col-md">
+                    <img class="img-fluid d-none d-sm-block" src="./img/react.svg" alt="">
+                </div>
+            </div>
+        </div>
+      </section>
+
+      <!-- Question Accordion -->
+       <section class="p-5 " id="questions">
+        <div class="container">
+            <h2 class="text-center mb-4">
+                Frequently Asked questions
+            </h2>
+            
+            <div class="accordion" id="questions">
+            <details class="accordion-item" name="questions" open>
+                <summary class="accordion-header">
+                    Where exactly are you located?
+                    <svg class="accordion-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="none"
+                        stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="m2 5 6 6 6-6" />
+                    </svg>
+                </summary>
+                <div class="accordion-body">
+                    <strong>Lorem ipsum dolor sit amet consectetur adipisicing elit. Sapiente voluptatibus beatae inventore deleniti, earum at?</strong> Lorem ipsum dolor sit amet consectetur, adipisicing elit. Aperiam perspiciatis ducimus velit deserunt delectus deleniti nihil ea optio natus laudantium!<code>name</code>.
+                </div>
+            </details>
+            <details class="accordion-item" name="questions">
+                <summary class="accordion-header">
+                    How much does it costs to attend?
+                    <svg class="accordion-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="none"
+                        stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="m2 5 6 6 6-6" />
+                    </svg>
+                </summary>
+                <div class="accordion-body">
+                    <strong>Lorem ipsum dolor sit amet consectetur adipisicing elit. Maiores, maxime!</strong> Lorem ipsum dolor sit amet consectetur adipisicing elit. Harum soluta adipisci ad enim corporis amet sequi doloremque saepe molestias beatae?
+                    <code>name</code> grouping.
+                </div>
+            </details>
+            
+            <details class="accordion-item" name="questions">
+                <summary class="accordion-header">
+                    What do i need to know?
+                    <svg class="accordion-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="none"
+                        stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="m2 5 6 6 6-6" />
+                    </svg>
+                </summary>
+                <div class="accordion-body">
+                    <strong>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Facere, sint?</strong> Lorem, ipsum dolor sit amet consectetur adipisicing elit. Numquam vitae quasi molestiae, non fuga sapiente unde possimus ea sunt animi?<code>name</code>, you only
+                    need to set <code>open</code> on each item.
+                </div>
+            </details>
+            <!-- Item 4 -->
+            <details class="accordion-item" name="questions">
+                <summary class="accordion-header">
+                    How do i sign up?
+                    <svg class="accordion-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="none"
+                        stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="m2 5 6 6 6-6" />
+                    </svg>
+                </summary>
+                <div class="accordion-body">
+                    <strong>Lorem ipsum dolor sit amet consectetur adipisicing elit. Maiores, maxime!</strong> Lorem ipsum dolor sit amet consectetur adipisicing elit. Harum soluta adipisci ad enim corporis amet sequi doloremque saepe molestias beatae?
+                    <code>name</code> grouping.
+                </div>
+            </details>
+            <!-- Item 5 -->
+             <details class="accordion-item" name="questions">
+                <summary class="accordion-header">
+                    Do you help me find a job?
+                    <svg class="accordion-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="none"
+                        stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="m2 5 6 6 6-6" />
+                    </svg>
+                </summary>
+                <div class="accordion-body">
+                    <strong>Lorem ipsum dolor sit amet consectetur adipisicing elit. Maiores, maxime!</strong> Lorem ipsum dolor sit amet consectetur adipisicing elit. Harum soluta adipisci ad enim corporis amet sequi doloremque saepe molestias beatae?
+                    <code>name</code> grouping.
+                </div>
+            </details>
+            </div>
+        </div>
+       </section>
+
+       <!-- Instructors -->
+        <section id="Instructors" class="p-5 bg-primary">
+            <div class="container">
+                <h2 class="text-center text-white">Our Instructors</h2>
+                <p class="lead text-center text-white mb-5">
+                    Our instructors all have 5+ years working as a web developer in the industry
+                </p>
+                <div class="row g-4">
+                    <!-- item 1 -->
+                    <div class="col-md-6 col-lg-3">
+                        <div class="card bg-light">
+                            <div class="card-body text-center">
+                                <img src="https://randomuser.me/api/portraits/men/15.jpg" class="rounded-circle mb-3" alt="">
+
+                                <h3 class="card-title mb-3">John Doe</h3>
+                                
+                                <p class="card-text">
+                                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptate in omnis pariatur, dolor possimus minima.
+                                </p>
+
+                                <a href="#" class="text-decoration-none">
+                                    <i class="bi bi-twitter text-dark mx-1"></i>
+                                </a>
+
+                                <a href="#" class="text-decoration-none">
+                                    <i class="bi bi-facebook text-dark mx-1"></i>
+                                </a>
+                                <a href="#" class="text-decoration-none">
+                                    <i class="bi bi-linkedin text-dark mx-1"></i>
+                                </a>
+                                <a href="#" class="text-decoration-none">
+                                    <i class="bi bi-instagram text-dark mx-1"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- item 2 -->
+                    <div class="col-md-6 col-lg-3">
+                        <div class="card bg-light">
+                            <div class="card-body text-center">
+                                <img src="https://randomuser.me/api/portraits/women/14.jpg" class="rounded-circle mb-3" alt="">
+
+                                <h3 class="card-title mb-3">Jane Doe</h3>
+                                
+                                <p class="card-text">
+                                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptate in omnis pariatur, dolor possimus minima.
+                                </p>
+
+                                <a href="#" class="text-decoration-none">
+                                    <i class="bi bi-twitter text-dark mx-1"></i>
+                                </a>
+
+                                <a href="#" class="text-decoration-none">
+                                    <i class="bi bi-facebook text-dark mx-1"></i>
+                                </a>
+                                <a href="#" class="text-decoration-none">
+                                    <i class="bi bi-linkedin text-dark mx-1"></i>
+                                </a>
+                                <a href="#" class="text-decoration-none">
+                                    <i class="bi bi-instagram text-dark mx-1"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- item 3 -->
+                    <div class="col-md-6 col-lg-3">
+                        <div class="card bg-light">
+                            <div class="card-body text-center">
+                                <img src="https://randomuser.me/api/portraits/men/3.jpg" class="rounded-circle mb-3" alt="">
+
+                                <h3 class="card-title mb-3">Steve Smith</h3>
+                                
+                                <p class="card-text">
+                                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptate in omnis pariatur, dolor possimus minima.
+                                </p>
+
+                                <a href="#" class="text-decoration-none">
+                                    <i class="bi bi-twitter text-dark mx-1"></i>
+                                </a>
+
+                                <a href="#" class="text-decoration-none">
+                                    <i class="bi bi-facebook text-dark mx-1"></i>
+                                </a>
+                                <a href="#" class="text-decoration-none">
+                                    <i class="bi bi-linkedin text-dark mx-1"></i>
+                                </a>
+                                <a href="#" class="text-decoration-none">
+                                    <i class="bi bi-instagram text-dark mx-1"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- item 4 -->
+                    <div class="col-md-6 col-lg-3">
+                        <div class="card bg-light">
+                            <div class="card-body text-center">
+                                <img src="https://randomuser.me/api/portraits/women/3.jpg" class="rounded-circle mb-3" alt="">
+
+                                <h3 class="card-title mb-3">Sara Smith</h3>
+                                
+                                <p class="card-text">
+                                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptate in omnis pariatur, dolor possimus minima.
+                                </p>
+
+                                <a href="#" class="text-decoration-none">
+                                    <i class="bi bi-twitter text-dark mx-1"></i>
+                                </a>
+
+                                <a href="#" class="text-decoration-none">
+                                    <i class="bi bi-facebook text-dark mx-1"></i>
+                                </a>
+                                <a href="#" class="text-decoration-none">
+                                    <i class="bi bi-linkedin text-dark mx-1"></i>
+                                </a>
+                                <a href="#" class="text-decoration-none">
+                                    <i class="bi bi-instagram text-dark mx-1"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact & Map -->
+         <section class="p-5">
+            <div class="container">
+                <div class="row g-4">
+                    <div class="col-md">
+                        <h2 class="text-center mb-4">Contact Info</h2>
+                        <ul class="list-group list-group-flush lead">
+                            <li class="list-group-item">
+                                <span class="fw-bold">
+                                    Main Location:
+                                </span>
+                                50 Main st Boston MA
+                            </li>
+                            <li class="list-group-item">
+                                <span class="fw-bold">
+                                    Enrollment Phone:
+                                </span>
+                                555-5555
+                            </li>
+                            <li class="list-group-item">
+                                <span class="fw-bold">
+                                    Student Phone: 
+                                </span>
+                                333-3333
+                            </li>
+                            <li class="list-group-item">
+                                <span class="fw-bold">
+                                    Enrollment Email:
+                                </span>
+                                enroll@frontendbc.test
+                            </li>
+                            <li class="list-group-item">
+                                <span class="fw-bold">
+                                    Student Email:
+                                </span>
+                                student@frontendbc.test
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="col-md">
+                        <div id="map"></div>
+                    </div>
+                </div>
+            </div>
+         </section>
+
+        <!-- Footer -->
+        <footer class="p-5 bg-dark text-light text-center position-relative">
+            <div class="container">
+                <p class="lead">
+                    Copyright &copy; 2021 Frontend Bootcamp
+                </p>
+
+                <a class="position-absolute bottom-0 end-0 p-5" href="#"><i class="bi bi-arrow-up-circle h1"></i></a>
+            </div>
+        </footer>
+
+
+        <!-- Modal -->
+        <div class="modal fade" id="enroll" tabindex="-1" role="dialog" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog" role="document">
+            <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="exampleModalLabel">Modal title</h5>
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                <span aria-hidden="true">&times;</span>
+                </button>
+            </div>
+            <div class="modal-body">
+               <p class="lead">
+                Fill out this form and we will get back to you 
+               </p>
+               <form>
+                <div class="mb-3">
+                    <label for="first-name" class="col-form-label">First name: </label>
+
+                    <input type="text" class="form-control" id="first-name">
+                </div>
+                <div class="mb-3">
+                    <label for="last-name" class="col-form-label">Last name: </label>
+
+                    <input type="text" class="form-control" id="last-name">
+                </div>
+                <div class="mb-3">
+                    <label for="email" class="col-form-label">Email: </label>
+
+                    <input type="text" class="form-control" id="email">
+                </div>
+                <div class="mb-3">
+                    <label for="phone" class="col-form-label">Phone Number: </label>
+
+                    <input type="text" class="form-control" id="phone">
+                </div>
+               </form>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-dismiss="modal">Close</button>
+                <button type="button" class="btn btn-primary">Save changes</button>
+            </div>
+            </div>
+        </div>
+       
+    
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+    <!-- Imports the Mapbox GL JS bundle -->
+    <script src="https://api.mapbox.com/mapbox-gl-js/v3.36.0/mapbox-gl.js"></script>
+
+    <!-- Instantiate Map -->
+    <script>
+    // creates the map, passing your access token to associate it with your Mapbox account, and setting the container, initial center, and zoom level
+    const map = new mapboxgl.Map({
+        accessToken: 'Your_Mapbox_Acc',
+        container: 'map', // container ID
+        center: [-71.060982, 42.35725], // starting position [lng, lat]. Note that lat must be set between -90 and 90
+        zoom: 9 // starting zoom
+    });
+</script>
+</body>
+</html>
